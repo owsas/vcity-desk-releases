@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Reportar una vulnerabilidad (en privado) / Report a vulnerability (privately)
+    url: mailto:hello@otherwisetech.com
+    about: No abras un issue público para fallas de seguridad. / Don't open a public issue for security problems.
+  - name: Descargar Vcity Desk / Download Vcity Desk
+    url: https://github.com/owsas/vcity-desk-releases/releases/latest
+    about: La última versión para macOS (Apple silicon). / The latest version for macOS (Apple silicon).
+  - name: Ayuda con Vcity / Vcity help
+    url: https://vcity.io
+    about: Preguntas sobre tu tienda o tu cuenta de Vcity. / Questions about your store or your Vcity account.

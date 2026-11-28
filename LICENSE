@@ -1,0 +1,32 @@
+Vcity Desk — proprietary software
+
+Copyright © 2026 Otherwise Technologies LLC. All rights reserved.
+
+Vcity Desk, including its object code, documentation, images and other files (the "Software"),
+is the proprietary property of Otherwise Technologies LLC, a Wyoming (USA) limited liability
+company ("Otherwise"). The Software is closed source; its source code is not published.
+
+Use. Otherwise grants you a non-exclusive, non-transferable, revocable licence to download the
+builds of the Software that Otherwise publishes (in this repository's releases, on
+https://vcity.io, on https://otherwisetech.com or through Otherwise Hub), and to install and use
+them on computers you own or control, to access the Vcity service (https://vcity.io) with your own
+account. Your use of the Vcity service itself is governed by its terms
+(https://vcity.io/terms-and-conditions).
+
+Without Otherwise's prior written permission you may not copy (except to install and back up the
+Software for your own use), modify, adapt, translate, create derivative works of, distribute,
+redistribute, republish, mirror, sublicense, sell, rent, lend or otherwise make the Software
+available to any third party, nor reverse engineer, decompile or disassemble it, except to the
+extent applicable law expressly permits this despite this limitation. Point others to this
+repository or to https://vcity.io instead of sharing the files.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NON-INFRINGEMENT. IN NO EVENT SHALL OTHERWISE BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+Third-party components included with the Software (for example the Raleway and Inter fonts, the
+Material Icons and the open-source libraries listed in THIRD-PARTY-NOTICES.md) remain under their
+own licenses, and nothing in this licence limits your rights under those licenses.
+
+Contact: hello@otherwisetech.com · https://otherwisetech.com
